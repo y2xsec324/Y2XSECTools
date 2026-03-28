@@ -22,15 +22,11 @@ Y2XSEC安全工具箱是一款专为安全从业者打造的工具集成管理�
 
 |                           启动界面                           |                      主界面 (网格视图)                       |
 | :----------------------------------------------------------: | :----------------------------------------------------------: |
-| <img width="724" height="474" alt="image" src="https://github.com/user-attachments/assets/4b67318f-e3c5-4c62-b6c9-c2e293d5637d" />
- | <img width="1480" height="951" alt="image" src="https://github.com/user-attachments/assets/4de30078-58e5-4ea1-a7a6-5387311ac24b" />
- |
+| <img width="724" height="474" alt="image" src="https://github.com/user-attachments/assets/4b67318f-e3c5-4c62-b6c9-c2e293d5637d" /> | <img width="1480" height="951" alt="image" src="https://github.com/user-attachments/assets/4de30078-58e5-4ea1-a7a6-5387311ac24b" /> |
 
 |                           列表视图                           |                           主题切换                           |
 | :----------------------------------------------------------: | :----------------------------------------------------------: |
-| <img width="1480" height="951" alt="image" src="https://github.com/user-attachments/assets/8d4daecd-9680-4731-be99-db83d3469ceb" />
- | <img width="1480" height="951" alt="image" src="https://github.com/user-attachments/assets/16271e72-072a-4436-8e9e-d26a0938080a" />
- |
+| <img width="1480" height="951" alt="image" src="https://github.com/user-attachments/assets/8d4daecd-9680-4731-be99-db83d3469ceb" /> | <img width="1480" height="951" alt="image" src="https://github.com/user-attachments/assets/16271e72-072a-4436-8e9e-d26a0938080a" /> |
 
 ## 🚀 快速开始
 
